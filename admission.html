@@ -1,0 +1,675 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Admission - Admission Form</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com">
+
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+    </style>
+</head>
+
+<body class="bg-gray-100 text-gray-800">
+
+    <!-- Header & Navigation (reused from index.html) -->
+    <header class="bg-red-500 shadow-md sticky top-0 z-50">
+        <nav class=" container mx-auto px-6 py-4 flex justify-between items-center">
+            <!-- Logo on the left -->
+            <a href="index.html" class="flex items-center space-x-2">
+                <img src="./assets/images/Sample Logo.jpg" alt="College Logo"
+                    style="height:50px; width: 50px;">
+                <span class="text-xl font-bold text-gray-900">ABC College</span>
+            </a>
+            <!-- Nav items on the right -->
+            <ul class="flex space-x-6 sm:space-x-8">
+                <li><a href="index.html"
+                        class="text-black font-medium hover:text-red-800 transition-colors duration-300">Home</a>
+                </li>
+                <li><a href="admission.html"
+                        class="text-black font-medium hover:text-red-800 transition-colors duration-300">Admission
+                        Form</a></li>
+                <li><a href="status.html"
+                        class="text-black font-medium hover:text-red-800 transition-colors duration-300">Application
+                        Status</a></li>
+                <li><a href="#footer"
+                        class="text-black font-medium hover:text-red-800 transition-colors duration-300">Contact
+                        Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Content for Admission Form -->
+    <main class="container mx-auto px-6 py-10">
+        <div class="bg-white rounded-xl shadow-lg p-8 max-w-2xl mx-auto">
+            <h1 class="text-4xl font-bold text-center text-blue-800 mb-6">Admission Application Form</h1>
+            <form id="admissionForm" class="space-y-6">
+                <!-- Basic Details Box -->
+                <div class="bg-gray-50 p-6 rounded-xl border border-gray-200 space-y-6">
+                    <h2 class="text-2xl font-bold text-gray-900">Basic Details</h2>
+                    <div>
+                        <label for="fullName" class="block text-sm font-medium text-gray-700">Full Name <span
+                                class="text-red-500">[required]</span></label>
+                        <input type="text" id="fullName" name="fullName"
+                            class="mt-1 block w-full px-4 py-2 border border-gray-300 rounded-md shadow-sm focus:ring-blue-500 focus:border-blue-500"
+                            placeholder="FORMAT - Surname   First name   Father's name" required>
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2">Gender <span
+                                class="text-red-500">[required]</span></label>
+                        <div class="flex items-center space-x-4">
+                            <div class="flex items-center">
+                                <input type="radio" id="genderFemale" name="gender" value="female"
+                                    class="focus:ring-blue-500 h-4 w-4 text-blue-600 border-gray-300" required>
+                                <label for="genderFemale" class="ml-2 block text-sm text-gray-700">Female</label>
+                            </div>
+                            <div class="flex items-center">
+                                <input type="radio" id="genderMale" name="gender" value="male"
+                                    class="focus:ring-blue-500 h-4 w-4 text-blue-600 border-gray-300">
+                                <label for="genderMale" class="ml-2 block text-sm text-gray-700">Male</label>
+                            </div>
+                            <div class="flex items-center">
+                                <input type="radio" id="genderOther" name="gender" value="other"
+                                    class="focus:ring-blue-500 h-4 w-4 text-blue-600 border-gray-300">
+                                <label for="genderOther" class="ml-2 block text-sm text-gray-700">Other</label>
+                            </div>
+                        </div>
+                    </div>
+                    <div>
+                        <label for="dob" class="block text-sm font-medium text-gray-700">Date of Birth <span
+                                class="text-red-500">[required]</span></label>
+                        <input type="date" id="dob" name="dob"
+                            class="mt-1 block w-full px-4 py-2 border border-gray-300 rounded-md shadow-sm focus:ring-blue-500 focus:border-blue-500"
+                            required>
+                    </div>
+                    <div>
+                        <label for="bloodGroup" class="block text-sm font-medium text-gray-700">Blood Group</label>
+                        <input type="text" id="bloodGroup" name="bloodGroup"
+                            class="mt-1 block w-full px-4 py-2 border border-gray-300 rounded-md shadow-sm focus:ring-blue-500 focus:border-blue-500">
+                    </div>
+                    <div>
+                        <label for="nationality" class="block text-sm font-medium text-gray-700">Nationality <span
+                                class="text-red-500">[required]</span></label>
+                        <select id="nationality" name="nationality"
+                            class="mt-1 block w-full px-4 py-2 border border-gray-300 rounded-md shadow-sm focus:ring-blue-500 focus:border-blue-500"
+                            required>
+                            <option value="" disabled selected>Select Nationality</option>
+                            <option value="afghan">Afghan</option>
+                            <option value="albanian">Albanian</option>
+                            <option value="algerian">Algerian</option>
+                            <option value="american">American</option>
+                            <option value="andorran">Andorran</option>
+                            <option value="angolan">Angolan</option>
+                            <option value="antiguans">Antiguans</option>
+                            <option value="argentinean">Argentinean</option>
+                            <option value="armenian">Armenian</option>
+                            <option value="australian">Australian</option>
+                            <option value="austrian">Austrian</option>
+                            <option value="azerbaijani">Azerbaijani</option>
+                            <option value="bahamian">Bahamian</option>
+                            <option value="bahraini">Bahraini</option>
+                            <option value="bangladeshi">Bangladeshi</option>
+                            <option value="barbadian">Barbadian</option>
+                            <option value="belarusian">Belarusian</option>
+                            <option value="belgian">Belgian</option>
+                            <option value="belizean">Belizean</option>
+                            <option value="beninese">Beninese</option>
+                            <option value="bhutanese">Bhutanese</option>
+                            <option value="bolivian">Bolivian</option>
+                            <option value="bosnian">Bosnian</option>
+                            <option value="botswanan">Botswanan</option>
+                            <option value="brazilian">Brazilian</option>
+                            <option value="british">British</option>
+                            <option value="bruneian">Bruneian</option>
+                            <option value="bulgarian">Bulgarian</option>
+                            <option value="burkinabe">Burkinabe</option>
+                            <option value="burmese">Burmese</option>
+                            <option value="burundian">Burundian</option>
+                            <option value="cambodian">Cambodian</option>
+                            <option value="cameroonian">Cameroonian</option>
+                            <option value="canadian">Canadian</option>
+                            <option value="cape verdean">Cape Verdean</option>
+                            <option value="central african">Central African</option>
+                            <option value="chadian">Chadian</option>
+                            <option value="chilean">Chilean</option>
+                            <option value="chinese">Chinese</option>
+                            <option value="colombian">Colombian</option>
+                            <option value="comoran">Comoran</option>
+                            <option value="congolese">Congolese</option>
+                            <option value="costa rican">Costa Rican</option>
+                            <option value="croatian">Croatian</option>
+                            <option value="cuban">Cuban</option>
+                            <option value="cypriot">Cypriot</option>
+                            <option value="czech">Czech</option>
+                            <option value="danish">Danish</option>
+                            <option value="djibouti">Djibouti</option>
+                            <option value="dominican">Dominican</option>
+                            <option value="dutch">Dutch</option>
+                            <option value="east timorese">East Timorese</option>
+                            <option value="ecuadorean">Ecuadorean</option>
+                            <option value="egyptian">Egyptian</option>
+                            <option value="emirian">Emirian</option>
+                            <option value="equatorial guinean">Equatorial Guinean</option>
+                            <option value="eritrean">Eritrean</option>
+                            <option value="estonian">Estonian</option>
+                            <option value="ethiopian">Ethiopian</option>
+                            <option value="fijian">Fijian</option>
+                            <option value="filipino">Filipino</option>
+                            <option value="finnish">Finnish</option>
+                            <option value="french">French</option>
+                            <option value="gabonese">Gabonese</option>
+                            <option value="gambian">Gambian</option>
+                            <option value="georgian">Georgian</option>
+                            <option value="german">German</option>
+                            <option value="ghanaian">Ghanaian</option>
+                            <option value="greek">Greek</option>
+                            <option value="grenadian">Grenadian</option>
+                            <option value="guatemalan">Guatemalan</option>
+                            <option value="guinea-bissau">Guinea-Bissau</option>
+                            <option value="guinean">Guinean</option>
+                            <option value="guyanese">Guyanese</option>
+                            <option value="haitian">Haitian</option>
+                            <option value="herzegovinian">Herzegovinian</option>
+                            <option value="honduran">Honduran</option>
+                            <option value="hungarian">Hungarian</option>
+                            <option value="icelandic">Icelandic</option>
+                            <option value="indian">Indian</option>
+                            <option value="indonesian">Indonesian</option>
+                            <option value="iranian">Iranian</option>
+                            <option value="iraqi">Iraqi</option>
+                            <option value="irish">Irish</option>
+                            <option value="israeli">Israeli</option>
+                            <option value="italian">Italian</option>
+                            <option value="ivorian">Ivorian</option>
+                            <option value="jamaican">Jamaican</option>
+                            <option value="japanese">Japanese</option>
+                            <option value="jordanian">Jordanian</option>
+                            <option value="kazakhstani">Kazakhstani</option>
+                            <option value="kenyan">Kenyan</option>
+                            <option value="kiribatian">Kiribatian</option>
+                            <option value="kuwaiti">Kuwaiti</option>
+                            <option value="kyrgyz">Kyrgyz</option>
+                            <option value="laotian">Laotian</option>
+                            <option value="latvian">Latvian</option>
+                            <option value="lebanese">Lebanese</option>
+                            <option value="lesothoan">Lesothoan</option>
+                            <option value="liberian">Liberian</option>
+                            <option value="libyan">Libyan</option>
+                            <option value="liechtensteiner">Liechtensteiner</option>
+                            <option value="lithuanian">Lithuanian</option>
+                            <option value="luxembourger">Luxembourger</option>
+                            <option value="macedonian">Macedonian</option>
+                            <option value="malagasy">Malagasy</option>
+                            <option value="malawian">Malawian</option>
+                            <option value="malaysian">Malaysian</option>
+                            <option value="maldivan">Maldivan</option>
+                            <option value="malian">Malian</option>
+                            <option value="maltese">Maltese</option>
+                            <option value="marshallese">Marshallese</option>
+                            <option value="mauritanian">Mauritanian</option>
+                            <option value="mauritian">Mauritian</option>
+                            <option value="mexican">Mexican</option>
+                            <option value="micronesian">Micronesian</option>
+                            <option value="moldovan">Moldovan</option>
+                            <option value="monacan">Monacan</option>
+                            <option value="mongolian">Mongolian</option>
+                            <option value="moroccan">Moroccan</option>
+                            <option value="mosotho">Mosotho</option>
+                            <option value="motswana">Motswana</option>
+                            <option value="mozambican">Mozambican</option>
+                            <option value="namibian">Namibian</option>
+                            <option value="nauruan">Nauruan</option>
+                            <option value="nepalese">Nepalese</option>
+                            <option value="new zealander">New Zealander</option>
+                            <option value="nicaraguan">Nicaraguan</option>
+                            <option value="nigerian">Nigerian</option>
+                            <option value="nigerien">Nigerien</option>
+                            <option value="north korean">North Korean</option>
+                            <option value="norwegian">Norwegian</option>
+                            <option value="omani">Omani</option>
+                            <option value="pakistani">Pakistani</option>
+                            <option value="palauan">Palauan</option>
+                            <option value="panamanian">Panamanian</option>
+                            <option value="papua new guinean">Papua New Guinean</option>
+                            <option value="paraguayan">Paraguayan</option>
+                            <option value="peruvian">Peruvian</option>
+                            <option value="polish">Polish</option>
+                            <option value="portuguese">Portuguese</option>
+                            <option value="qatari">Qatari</option>
+                            <option value="romanian">Romanian</option>
+                            <option value="russian">Russian</option>
+                            <option value="rwandan">Rwandan</option>
+                            <option value="saint lucian">Saint Lucian</option>
+                            <option value="salvadoran">Salvadoran</option>
+                            <option value="samoan">Samoan</option>
+                            <option value="san marinese">San Marinese</option>
+                            <option value="sao tomean">Sao Tomean</option>
+                            <option value="saudi">Saudi</option>
+                            <option value="scottish">Scottish</option>
+                            <option value="senegalese">Senegalese</option>
+                            <option value="serbian">Serbian</option>
+                            <option value="seychellois">Seychellois</option>
+                            <option value="sierra leonean">Sierra Leonean</option>
+                            <option value="singaporean">Singaporean</option>
+                            <option value="slovakian">Slovakian</option>
+                            <option value="slovenian">Slovenian</option>
+                            <option value="solomon islander">Solomon Islander</option>
+                            <option value="somali">Somali</option>
+                            <option value="south african">South African</option>
+                            <option value="south korean">South Korean</option>
+                            <option value="spanish">Spanish</option>
+                            <option value="sri lankan">Sri Lankan</option>
+                            <option value="sudanese">Sudanese</option>
+                            <option value="surinamer">Surinamer</option>
+                            <option value="swazi">Swazi</option>
+                            <option value="swedish">Swedish</option>
+                            <option value="swiss">Swiss</option>
+                            <option value="syrian">Syrian</option>
+                            <option value="taiwanese">Taiwanese</option>
+                            <option value="tajik">Tajik</option>
+                            <option value="tanzanian">Tanzanian</option>
+                            <option value="thai">Thai</option>
+                            <option value="togolese">Togolese</option>
+                            <option value="tongan">Tongan</option>
+                            <option value="tunisian">Tunisian</option>
+                            <option value="turkish">Turkish</option>
+                            <option value="turkmen">Turkmen</option>
+                            <option value="tuvaluan">Tuvaluan</option>
+                            <option value="ugandan">Ugandan</option>
+                            <option value="ukrainian">Ukrainian</option>
+                            <option value="uruguayan">Uruguayan</option>
+                            <option value="uzbekistani">Uzbekistani</option>
+                            <option value="venezuelan">Venezuelan</option>
+                            <option value="vietnamese">Vietnamese</option>
+                            <option value="welsh">Welsh</option>
+                            <option value="yemenite">Yemenite</option>
+                            <option value="zambian">Zambian</option>
+                            <option value="zimbabwean">Zimbabwean</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2">Category <span
+                                class="text-red-500">[required]</span></label>
+                        <div class="grid grid-cols-2 md:grid-cols-3 gap-2">
+                            <div class="flex items-center">
+                                <input type="radio" id="categoryOpen" name="category" value="Open"
+                                    class="focus:ring-blue-500 h-4 w-4 text-blue-600 border-gray-300" required>
+                                <label for="categoryOpen" class="ml-2 block text-sm text-gray-700">Open</label>
+                            </div>
+                            <div class="flex items-center">
+                                <input type="radio" id="categorySC" name="category" value="SC"
+                                    class="focus:ring-blue-500 h-4 w-4 text-blue-600 border-gray-300">
+                                <label for="categorySC" class="ml-2 block text-sm text-gray-700">SC</label>
+                            </div>
+                            <div class="flex items-center">
+                                <input type="radio" id="categoryST" name="category" value="ST"
+                                    class="focus:ring-blue-500 h-4 w-4 text-blue-600 border-gray-300">
+                                <label for="categoryST" class="ml-2 block text-sm text-gray-700">ST</label>
+                            </div>
+                            <div class="flex items-center">
+                                <input type="radio" id="categoryNT1" name="category" value="NT1"
+                                    class="focus:ring-blue-500 h-4 w-4 text-blue-600 border-gray-300">
+                                <label for="categoryNT1" class="ml-2 block text-sm text-gray-700">NT1</label>
+                            </div>
+                            <div class="flex items-center">
+                                <input type="radio" id="categoryNT2" name="category" value="NT2"
+                                    class="focus:ring-blue-500 h-4 w-4 text-blue-600 border-gray-300">
+                                <label for="categoryNT2" class="ml-2 block text-sm text-gray-700">NT2</label>
+                            </div>
+                            <div class="flex items-center">
+                                <input type="radio" id="categoryNT3" name="category" value="NT3"
+                                    class="focus:ring-blue-500 h-4 w-4 text-blue-600 border-gray-300">
+                                <label for="categoryNT3" class="ml-2 block text-sm text-gray-700">NT3</label>
+                            </div>
+                            <div class="flex items-center">
+                                <input type="radio" id="categoryVJ" name="category" value="VJ"
+                                    class="focus:ring-blue-500 h-4 w-4 text-blue-600 border-gray-300">
+                                <label for="categoryVJ" class="ml-2 block text-sm text-gray-700">VJ</label>
+                            </div>
+                            <div class="flex items-center">
+                                <input type="radio" id="categoryDT" name="category" value="DT"
+                                    class="focus:ring-blue-500 h-4 w-4 text-blue-600 border-gray-300">
+                                <label for="categoryDT" class="ml-2 block text-sm text-gray-700">DT</label>
+                            </div>
+                            <div class="flex items-center">
+                                <input type="radio" id="categoryOBC" name="category" value="OBC"
+                                    class="focus:ring-blue-500 h-4 w-4 text-blue-600 border-gray-300">
+                                <label for="categoryOBC" class="ml-2 block text-sm text-gray-700">OBC</label>
+                            </div>
+                        </div>
+                    </div>
+                    <div>
+                        <label for="program" class="block text-sm font-medium text-gray-700">Program of Interest <span
+                                class="text-red-500">[required]</span></label>
+                        <select id="program" name="program"
+                            class="mt-1 block w-full px-4 py-2 border border-gray-300 rounded-md shadow-sm focus:ring-blue-500 focus:border-blue-500"
+                            required>
+                            <option value="">Select a Program</option>
+                            <option value="electrical_engineering">Electrical Engineering</option>
+                            <option value="mechanical_engineering">Mechanical Engineering</option>
+                            <option value="ai_ds_engineering">Engineering with AI & DS</option>
+                            <option value="bba">BBA (Bachelor's of Business Administration)</option>
+                            <option value="mba">MBA (Master's of Business Administration)</option>
+                            <option value="bca">BCA (Bachelor's of Computer Application)</option>
+                            <option value="mca">MCA (Master's of Computer Application)</option>
+                            <option value="diploma">Diploma (Polytechnic)</option>
+                            <option value="pharmacy">Pharmacy</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label for="aboutYourself" class="block text-sm font-medium text-gray-700">Tell us about
+                            yourself</label>
+                        <textarea id="aboutYourself" name="aboutYourself" rows="4"
+                            class="resize-none block w-full px-4 py-2 border border-gray-300 rounded-md shadow-sm focus:ring-blue-500 focus:border-blue-500"></textarea>
+                    </div>
+                </div>
+
+                <!-- Contact Details Box -->
+                <div class="bg-gray-50 p-6 rounded-xl border border-gray-200 space-y-6">
+                    <h2 class="text-2xl font-bold text-gray-900">Contact Details</h2>
+                    <div>
+                        <label for="permanentAddress" class="block text-sm font-medium text-gray-700">Permanent Address
+                            <span class="text-red-500">[required]</span></label>
+                        <textarea id="permanentAddress" name="permanentAddress" rows="3"
+                            class="resize-none mt-1 block w-full px-4 py-2 border border-gray-300 rounded-md shadow-sm focus:ring-blue-500 focus:border-blue-500"
+                            required></textarea>
+                    </div>
+                    <div>
+                        <label for="city" class="block text-sm font-medium text-gray-700">City <span
+                                class="text-red-500">[required]</span></label>
+                        <input type="text" id="city" name="city"
+                            class="mt-1 block w-full px-4 py-2 border border-gray-300 rounded-md shadow-sm focus:ring-blue-500 focus:border-blue-500"
+                            required>
+                    </div>
+                    <div>
+                        <label for="pincode" class="block text-sm font-medium text-gray-700">Pincode <span
+                                class="text-red-500">[required]</span></label>
+                        <input type="text" id="pincode" name="pincode"
+                            class="mt-1 block w-full px-4 py-2 border border-gray-300 rounded-md shadow-sm focus:ring-blue-500 focus:border-blue-500"
+                            required>
+                        <!-- Error message for Pincode validation -->
+                        <div id="pincode-error" class="text-red-500 text-xs mt-1 hidden"></div>
+                    </div>
+                    <div>
+                        <label for="state" class="block text-sm font-medium text-gray-700">State <span
+                                class="text-red-500">[required]</span></label>
+                        <input type="text" id="state" name="state"
+                            class="mt-1 block w-full px-4 py-2 border border-gray-300 rounded-md shadow-sm focus:ring-blue-500 focus:border-blue-500"
+                            required>
+                    </div>
+                    <div>
+                        <label for="telNo" class="block text-sm font-medium text-gray-700">Tel No (with STD
+                            code)</label>
+                        <input type="tel" id="telNo" name="telNo"
+                            class="mt-1 block w-full px-4 py-2 border border-gray-300 rounded-md shadow-sm focus:ring-blue-500 focus:border-blue-500">
+                    </div>
+                    <div>
+                        <label for="localAddress" class="block text-sm font-medium text-gray-700">Local Address</label>
+                        <textarea id="localAddress" name="localAddress" rows="3"
+                            class="resize-none mt-1 block w-full px-4 py-2 border border-gray-300 rounded-md shadow-sm focus:ring-blue-500 focus:border-blue-500"></textarea>
+                    </div>
+                    <div>
+                        <label for="email" class="block text-sm font-medium text-gray-700">Email Address <span
+                                class="text-red-500">[required]</span></label>
+                        <input type="email" id="email" name="email"
+                            class="mt-1 block w-full px-4 py-2 border border-gray-300 rounded-md shadow-sm focus:ring-blue-500 focus:border-blue-500"
+                            required>
+                    </div>
+                    <div>
+                        <label for="phone" class="block text-sm font-medium text-gray-700">Phone Number <span
+                                class="text-red-500">[required]</span></label>
+                        <input type="tel" id="phone" name="phone"
+                            class="mt-1 block w-full px-4 py-2 border border-gray-300 rounded-md shadow-sm focus:ring-blue-500 focus:border-blue-500"
+                            required>
+                        <!-- Error message for Phone validation -->
+                        <div id="phone-error" class="text-red-500 text-xs mt-1 hidden"></div>
+                    </div>
+                    <div>
+                        <label for="alternatePhone" class="block text-sm font-medium text-gray-700">Alternate Phone
+                            Number <span class="text-red-500">[required]</span></label>
+                        <input type="tel" id="alternatePhone" name="alternatePhone"
+                            class="mt-1 block w-full px-4 py-2 border border-gray-300 rounded-md shadow-sm focus:ring-blue-500 focus:border-blue-500"
+                            required>
+                        <!-- Error message for Alternate Phone validation -->
+                        <div id="alternate-phone-error" class="text-red-500 text-xs mt-1 hidden"></div>
+                    </div>
+                </div>
+
+                <!-- Family Details Box -->
+                <div class="bg-gray-50 p-6 rounded-xl border border-gray-200 space-y-6">
+                    <h2 class="text-2xl font-bold text-gray-900">Family Details</h2>
+                    <!-- Father's Details Sub-section -->
+                    <div class="space-y-4">
+                        <h3 class="text-xl font-semibold text-gray-800">Father's Details</h3>
+                        <div>
+                            <label for="fatherName" class="block text-sm font-medium text-gray-700">Father's Name /
+                                Guardian's Name <span class="text-red-500">[required]</span></label>
+                            <input type="text" id="fatherName" name="fatherName"
+                                class="mt-1 block w-full px-4 py-2 border border-gray-300 rounded-md shadow-sm focus:ring-blue-500 focus:border-blue-500"
+                                required>
+                        </div>
+                        <div>
+                            <label for="fatherOccupation"
+                                class="block text-sm font-medium text-gray-700">Occupation</label>
+                            <input type="text" id="fatherOccupation" name="fatherOccupation"
+                                class="mt-1 block w-full px-4 py-2 border border-gray-300 rounded-md shadow-sm focus:ring-blue-500 focus:border-blue-500">
+                        </div>
+                        <div>
+                            <label for="fatherCompany" class="block text-sm font-medium text-gray-700">Name of the
+                                Company</label>
+                            <input type="text" id="fatherCompany" name="fatherCompany"
+                                class="mt-1 block w-full px-4 py-2 border border-gray-300 rounded-md shadow-sm focus:ring-blue-500 focus:border-blue-500">
+                        </div>
+                        <div>
+                            <label for="fatherDesignation"
+                                class="block text-sm font-medium text-gray-700">Designation</label>
+                            <input type="text" id="fatherDesignation" name="fatherDesignation"
+                                class="mt-1 block w-full px-4 py-2 border border-gray-300 rounded-md shadow-sm focus:ring-blue-500 focus:border-blue-500">
+                        </div>
+                    </div>
+                    <!-- Mother's Details Sub-section -->
+                    <div class="space-y-4 pt-4 border-t border-gray-200">
+                        <h3 class="text-xl font-semibold text-gray-800">Mother's Details</h3>
+                        <div>
+                            <label for="motherName" class="block text-sm font-medium text-gray-700">Mother's
+                                Name</label>
+                            <input type="text" id="motherName" name="motherName"
+                                class="mt-1 block w-full px-4 py-2 border border-gray-300 rounded-md shadow-sm focus:ring-blue-500 focus:border-blue-500">
+                        </div>
+                        <div>
+                            <label for="motherOccupation"
+                                class="block text-sm font-medium text-gray-700">Occupation</label>
+                            <input type="text" id="motherOccupation" name="motherOccupation"
+                                class="mt-1 block w-full px-4 py-2 border border-gray-300 rounded-md shadow-sm focus:ring-blue-500 focus:border-blue-500">
+                        </div>
+                        <div>
+                            <label for="motherCompany" class="block text-sm font-medium text-gray-700">Name of the
+                                Company</label>
+                            <input type="text" id="motherCompany" name="motherCompany"
+                                class="mt-1 block w-full px-4 py-2 border border-gray-300 rounded-md shadow-sm focus:ring-blue-500 focus:border-blue-500">
+                        </div>
+                        <div>
+                            <label for="motherDesignation"
+                                class="block text-sm font-medium text-gray-700">Designation</label>
+                            <input type="text" id="motherDesignation" name="motherDesignation"
+                                class="mt-1 block w-full px-4 py-2 border border-gray-300 rounded-md shadow-sm focus:ring-blue-500 focus:border-blue-500">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex items-center justify-center">
+                    <button type="submit"
+                        class="w-full sm:w-auto px-8 py-3 bg-blue-600 text-white font-bold rounded-lg shadow-lg hover:bg-blue-700 transition-colors duration-300 transform hover:scale-105">
+                        Submit Application
+                    </button>
+                </div>
+            </form>
+        </div>
+    </main>
+
+    <!-- Popup Window -->
+    <div id="confirmation-popup"
+        class="fixed inset-0 bg-gray-900 bg-opacity-50 flex items-center justify-center p-4 z-50 hidden">
+        <div
+            class="bg-white rounded-xl shadow-2xl p-8 max-w-md w-full text-center space-y-4 transform scale-95 transition-transform duration-300">
+            <svg class="mx-auto h-16 w-16 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                    d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+            </svg>
+            <h2 class="text-2xl font-bold text-gray-900">Your details have been submitted!</h2>
+            <p class="text-lg text-gray-600">Your Application Number is:</p>
+            <p class="text-3xl font-extrabold text-blue-600 tracking-wider" id="app-number">APNO0001</p>
+            <p class="text-sm text-gray-500 italic">Please note this application number to track the status of your
+                application.</p>
+            <button id="close-popup"
+                class="w-full px-4 py-2 bg-blue-600 text-white font-bold rounded-lg hover:bg-blue-700 transition-colors">Close</button>
+        </div>
+    </div>
+
+
+    <!-- Footer (reused from index.html) -->
+    <footer id="footer" name="footer" class="bg-gray-800 text-gray-300 py-10 mt-12">
+        <div class="container mx-auto px-6 text-center md:text-left">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Quick Links -->
+                <div>
+                    <h3 class="text-xl font-semibold text-white mb-4">Quick Links</h3>
+                    <ul class="space-y-2">
+                        <li><a href="index.html" class="hover:text-white transition-colors">Home</a></li>
+                        <li><a href="admission.html" class="hover:text-white transition-colors">Admission Form</a></li>
+                        <li><a href="status.html" class="hover:text-white transition-colors">Application Status</a></li>
+                        <li><a href="contact.html" class="hover:text-white transition-colors">Contact Us</a></li>
+                    </ul>
+                </div>
+                <!-- Contact Us -->
+                <div>
+                    <h3 class="text-xl font-semibold text-white mb-4">Contact Us</h3>
+                    <p>123 College Ave, Cityville, State 12345</p>
+                    <p>Email: admissions@eduverse.edu</p>
+                    <p>Phone: (123) 456-7890</p>
+                </div>
+                <!-- Social Media -->
+                <div>
+                    <h3 class="text-xl font-semibold text-white mb-4">Follow Us</h3>
+                    <ul class="flex space-x-4 justify-center md:justify-start">
+                        <li><a href="#" class="hover:text-white transition-colors">Facebook</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Twitter</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Instagram</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">LinkedIn</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="border-t border-gray-700 mt-8 pt-4 text-center text-sm text-gray-500">
+            &copy; 2020 . All Rights Reserved | Designed And Developed by Digital Content Development DCD-ARQAC, JSPM-TSSM, Pune.
+        </div>
+    </footer>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const form = document.getElementById('admissionForm');
+            const popup = document.getElementById('confirmation-popup');
+            const appNumberElement = document.getElementById('app-number');
+            const closeBtn = document.getElementById('close-popup');
+
+            // Get input fields for validation
+            const nationalityInput = document.getElementById('nationality');
+            const phoneInput = document.getElementById('phone');
+            const alternatePhoneInput = document.getElementById('alternatePhone');
+            const pincodeInput = document.getElementById('pincode');
+            const phoneError = document.getElementById('phone-error');
+            const alternatePhoneError = document.getElementById('alternate-phone-error');
+            const pincodeError = document.getElementById('pincode-error');
+
+            // Function to generate a unique application number based on the current timestamp
+            const generateApplicationNumber = () => {
+                const timestamp = Date.now();
+                return `APNO${timestamp}`;
+            };
+
+            // Event listener for form submission
+            form.addEventListener('submit', function (event) {
+                event.preventDefault();
+                let isFormValid = true;
+
+                // Reset previous error messages
+                phoneError.classList.add('hidden');
+                alternatePhoneError.classList.add('hidden');
+                pincodeError.classList.add('hidden');
+
+                // Perform country-specific validation
+                if (nationalityInput.value === 'indian') {
+                    const phoneRegex = /^\d{10}$/;
+                    const pincodeRegex = /^\d{6}$/;
+
+                    // Validate main phone number
+                    if (!phoneRegex.test(phoneInput.value)) {
+                        phoneError.textContent = 'Please enter a valid 10-digit Indian phone number.';
+                        phoneError.classList.remove('hidden');
+                        isFormValid = false;
+                    }
+
+                    // Validate alternate phone number
+                    if (!phoneRegex.test(alternatePhoneInput.value)) {
+                        alternatePhoneError.textContent = 'Please enter a valid 10-digit Indian alternate phone number.';
+                        alternatePhoneError.classList.remove('hidden');
+                        isFormValid = false;
+                    }
+
+                    // Validate pincode
+                    if (!pincodeRegex.test(pincodeInput.value)) {
+                        pincodeError.textContent = 'Please enter a valid 6-digit Indian pincode.';
+                        pincodeError.classList.remove('hidden');
+                        isFormValid = false;
+                    }
+                }
+
+                // ✅ If all validation passes
+                if (isFormValid && form.checkValidity()) {
+                    // Generate the unique application number
+                    const newAppNumber = generateApplicationNumber();
+
+                    // Collect important form data
+                    const formData = {
+                        applicationId: newAppNumber,
+                        fullName: document.getElementById('fullName').value,
+                        email: document.getElementById('email').value,
+                        phone: document.getElementById('phone').value,
+                        status: "Submitted", // default status
+                        submittedAt: new Date().toLocaleString()
+                    };
+
+                    // Save to localStorage
+                    let applications = JSON.parse(localStorage.getItem("applications")) || [];
+                    applications.push(formData);
+                    localStorage.setItem("applications", JSON.stringify(applications));
+
+                    // Update popup
+                    appNumberElement.textContent = newAppNumber;
+                    popup.classList.remove('hidden');
+
+                    // Small animation
+                    setTimeout(() => {
+                        const popupContent = popup.querySelector('div');
+                        popupContent.classList.remove('scale-95');
+                        popupContent.classList.add('scale-100');
+                    }, 10);
+                }
+            });
+
+            // Hide the popup when the close button is clicked
+            closeBtn.addEventListener('click', () => {
+                popup.classList.add('hidden');
+            });
+        });
+    </script>
+</body>
+
+</html>
